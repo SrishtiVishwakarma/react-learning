@@ -57,3 +57,57 @@ main.jsx → App.jsx → UI in browser
 - JSX allows HTML-like syntax inside JavaScript.
 - `App.jsx` contains the main UI component.
 - `main.jsx` starts the React application.
+
+
+## Day 2 — JSX and Components
+
+### JSX
+JSX allows us to write HTML-like syntax inside JavaScript.
+
+Example:
+
+function App() {
+  return <h1>Hello React</h1>;
+}
+
+### JSX Rules
+- JSX must return a single parent element.
+- Use `className` instead of `class`.
+- JavaScript expressions can be written inside `{}`.
+- All tags must be properly closed.
+
+### Components
+Components are reusable pieces of UI.
+
+A React component is usually a JavaScript function that returns JSX.
+
+Example:
+
+function Welcome() {
+  return <h1>Welcome to React</h1>;
+}
+
+### Creating Components
+Components should start with a capital letter.
+
+Example:
+
+function Header() {
+  return <h1>My Website</h1>;
+}
+
+function Footer() {
+  return <p>Copyright 2026</p>;
+}
+
+### Using Components
+A component can be used like an HTML element:
+
+<Header />
+<Footer />
+
+### Key Takeaways
+- JSX makes it easier to write UI inside JavaScript.
+- Components help break a UI into reusable pieces.
+- Component names should start with a capital letter.
+- Components can be created as JavaScript functions.
