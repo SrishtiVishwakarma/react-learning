@@ -1,0 +1,21 @@
+#passwordinput{
+width: 30vw;
+height: 5vh;
+border-radius: 5px;
+font-size: 1rem;
+}
+
+#copybtn{
+  background-color: blue;
+  height: 5vh;
+  width:5vw;
+  margin-left:10px;
+  border-radius: 5px;
+}
+
+#container{
+  margin:30vh 30vh;
+  background-color: lightgreen;
+  height: 25vh;
+  font-size: 1rem;
+}

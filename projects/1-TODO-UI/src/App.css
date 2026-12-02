@@ -1,0 +1,41 @@
+h1{
+  text-align: center;
+  color: rgb(73, 132, 235);
+}
+
+.class{
+  display: flex;
+}
+input{
+ 
+  height: 5.5vh;
+  width: 20vw;
+  justify-content: center;
+align-items: center;
+}
+
+button{
+margin-left: 8px;
+height: 5vh;
+  width: 8vw;
+  background-color: rgb(71, 185, 71);
+}
+
+#delete{
+  margin-left: 8px;
+height: 5vh;
+  width: 8vw;
+  background-color: rgb(241, 129, 69);
+}
+
+#task{
+  margin-top: 5px;
+height: 5.5vh;
+  width: 20vw;
+  justify-content: center;
+align-items: center;
+}
+
+.card{
+  display: flex;
+}
